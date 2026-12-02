@@ -65,19 +65,6 @@ aoiparadise/
 
 Rutas principales (`index.php?r=...`): `inicio`, `mangas`, `figuras`, `productos`, `novedades`, `carrito`, `mis-pedidos`, `login`, `registro`, y para el administrador `usuarios`, `admin/productos`, `admin/stock`, `admin/pedidos`, `admin/compras`, `admin/reportes`.
 
-## Subir a GitHub
-
-```bash
-git init
-git add .
-git commit -m "AoiParadise: tienda anime en PHP con MVC"
-git branch -M main
-git remote add origin https://github.com/TU_USUARIO/aoiparadise.git
-git push -u origin main
-```
-
-Si subes los archivos arrastrándolos en la web de GitHub, **no** incluyas `config/config.php` ni las carpetas `libs/` y `vendor/` (`.gitignore` solo funciona con Git).
-
 ## Contacto
 
 aoiparadisetiendaanime@gmail.com
