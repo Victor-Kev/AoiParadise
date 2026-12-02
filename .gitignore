@@ -1,0 +1,13 @@
+# Configuración local (aquí van tus datos reales: base de datos, WhatsApp, etc.)
+/config/config.php
+
+# Dependencias (se instalan con "composer install" o copiando Dompdf en libs/dompdf)
+/vendor/
+/libs/
+
+# Archivos del sistema y del editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

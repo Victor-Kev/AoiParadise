@@ -1,0 +1,95 @@
+/* Estilos SOLO de Novedades (novedades.php). Misma paleta de estilos.css */
+
+/* ===== Portada ===== */
+.nov-portada {
+    position: relative; overflow: hidden;
+    background: #2a1905 url("../imagenes/consola_ps2.jpg") center / cover no-repeat;
+    border-bottom: 1px solid var(--aoi-borde);
+}
+.nov-portada::before {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(42, 25, 5, .92) 0%, rgba(42, 25, 5, .7) 55%, rgba(42, 25, 5, .35) 100%);
+}
+.nov-portada .container-xl { position: relative; z-index: 2; padding-top: 4rem; padding-bottom: 4.6rem; }
+.nov-etiqueta {
+    display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+    color: #fff; background: var(--aoi-naranja); padding: .35rem .9rem; border-radius: 999px;
+}
+.nov-titulo { font-size: 3.1rem; font-weight: 800; color: #fff; margin: 1rem 0 .7rem; line-height: 1.1; text-shadow: 0 3px 18px rgba(0, 0, 0, .35); }
+.nov-titulo span { color: #ffb347; }
+.nov-texto { font-size: 1.15rem; color: #ffe9cc; max-width: 32em; margin-bottom: 1.6rem; }
+.nov-botones { display: flex; flex-wrap: wrap; gap: .75rem; }
+.nov-botones .btn { padding: .75rem 1.6rem; font-size: 1.02rem; }
+.nov-portada .btn-claro {
+    background: rgba(255, 255, 255, .14); border: 2px solid rgba(255, 255, 255, .85);
+    color: #fff; font-weight: 700; border-radius: 10px; backdrop-filter: blur(4px);
+}
+.nov-portada .btn-claro:hover { background: #fff; color: var(--aoi-naranja-osc); border-color: #fff; }
+
+/* ===== Cómo reservar (pasos) ===== */
+.pasos {
+    position: relative; z-index: 3; margin-top: -2.2rem;
+    background: #fff; border-radius: 18px; box-shadow: var(--sombra-fuerte); padding: 1.2rem 1rem;
+}
+.paso { display: flex; align-items: center; gap: .85rem; padding: .3rem .6rem; }
+.paso-num {
+    flex-shrink: 0; width: 42px; height: 42px; border-radius: 50%;
+    display: grid; place-items: center; font-weight: 800; font-size: 1.1rem;
+    color: #fff; background: linear-gradient(135deg, var(--aoi-naranja-osc), #ffa733);
+}
+.paso b { display: block; line-height: 1.2; }
+.paso small { color: var(--aoi-suave); line-height: 1.25; display: block; }
+
+/* ===== Cabecera de sección ===== */
+.nov-cab { margin: 3.2rem 0 1.4rem; }
+.nov-cab .titulo-seccion { margin: 0; }
+.nov-sub { color: var(--aoi-suave); margin: .2rem 0 0; }
+
+/* ===== Tarjetas de consolas ===== */
+.consola-card {
+    position: relative; display: flex; flex-direction: column; height: 100%;
+    background: #fff; border-radius: 20px; overflow: hidden;
+    box-shadow: var(--sombra-suave); transition: transform .25s ease, box-shadow .25s ease;
+}
+.consola-card:hover { transform: translateY(-6px); box-shadow: var(--sombra-fuerte); }
+.consola-img { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #2a1905; }
+.consola-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.consola-card:hover .consola-img img { transform: scale(1.07); }
+.consola-img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(42, 25, 5, .55) 0%, rgba(42, 25, 5, 0) 55%); }
+.consola-badge {
+    position: absolute; top: 12px; left: 12px; z-index: 2;
+    background: var(--aoi-naranja); color: #fff; font-weight: 800; font-size: .75rem;
+    letter-spacing: 1px; text-transform: uppercase; padding: .3rem .7rem; border-radius: 999px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
+}
+.consola-cuerpo { display: flex; flex-direction: column; flex-grow: 1; padding: 1.2rem 1.2rem 1.3rem; }
+.consola-nombre { font-size: 1.35rem; font-weight: 800; margin: 0 0 .5rem; }
+.consola-desc { color: #4a3f35; font-size: .95rem; margin-bottom: .9rem; }
+.chips-juegos { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1.1rem; }
+.chip-juego {
+    font-size: .78rem; font-weight: 700; color: var(--aoi-naranja-osc);
+    background: rgba(255, 140, 0, .13); border-radius: 999px; padding: .25rem .7rem;
+}
+
+/* ===== Reserva ===== */
+.reserva-info {
+    height: 100%; color: #fff; border-radius: 22px; padding: 2rem 1.7rem;
+    background: linear-gradient(135deg, var(--aoi-naranja-osc) 0%, #ffa733 100%);
+    box-shadow: var(--sombra-fuerte);
+}
+.reserva-info h2 { font-weight: 800; font-size: 1.8rem; margin-bottom: .6rem; }
+.reserva-info p { color: #fff4e3; }
+.reserva-info ul { list-style: none; padding: 0; margin: 1.2rem 0 1.5rem; }
+.reserva-info li { display: flex; gap: .6rem; align-items: flex-start; margin-bottom: .7rem; font-weight: 600; }
+.reserva-info li::before { content: "✓"; flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #fff; color: var(--aoi-naranja-osc); font-size: .8rem; font-weight: 800; display: grid; place-items: center; margin-top: 1px; }
+.reserva-info .btn-blanco { background: #fff; color: var(--aoi-naranja-osc); font-weight: 800; border-radius: 10px; border: 2px solid #fff; padding: .6rem 1.3rem; }
+.reserva-info .btn-blanco:hover { background: transparent; color: #fff; }
+.form-reserva { border-radius: 22px; }
+.form-reserva .vista-reserva { margin-bottom: 1rem; }
+
+@media (max-width: 767.98px) {
+    .nov-portada .container-xl { padding-top: 2.8rem; padding-bottom: 3.8rem; }
+    .nov-titulo { font-size: 2.2rem; }
+    .nov-texto { font-size: 1rem; }
+    .nov-portada::before { background: rgba(42, 25, 5, .8); }
+}

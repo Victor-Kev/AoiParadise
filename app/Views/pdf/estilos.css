@@ -1,0 +1,33 @@
+@page { margin: 95px 36px 65px 36px; }
+body { font-family: 'DejaVu Sans', sans-serif; font-size: 10px; color: #2a2118; }
+
+header { position: fixed; top: -72px; left: 0; right: 0; height: 40px; }
+.marca { font-size: 22px; font-weight: bold; color: #1a1a1a; }
+.marca b { color: #e67e00; }
+.linea { border-bottom: 2px solid #ff8c00; margin-top: 6px; }
+
+footer { position: fixed; bottom: -48px; left: 0; right: 0; font-size: 8px; color: #7a6a58; border-top: 1px solid #f3d9b5; padding-top: 6px; }
+
+h1 { font-size: 17px; margin: 0 0 2px 0; }
+.sub { color: #7a6a58; margin: 0 0 12px 0; }
+h2 { font-size: 12px; color: #e67e00; margin: 18px 0 6px 0; }
+.nota { color: #7a6a58; font-style: italic; margin: 12px 0; }
+
+table { width: 100%; border-collapse: collapse; }
+thead { display: table-header-group; }
+th { background: #ffe1b8; color: #965000; text-align: left; padding: 5px 6px; border: 1px solid #f3d9b5; font-size: 9px; }
+td { padding: 4px 6px; border-bottom: 1px solid #f3d9b5; }
+tr { page-break-inside: avoid; }
+tr.par td { background: #fdf3e7; }
+tr.total td { font-weight: bold; background: #fff0dc; border-top: 2px solid #ff8c00; }
+.der { text-align: right; }
+.cen { text-align: center; }
+
+table.tarjetas { border-collapse: separate; border-spacing: 8px 0; margin: 0 -8px 6px -8px; width: 104%; }
+table.tarjetas td { width: 33%; background: #fff0dc; border: 1px solid #f3d9b5; text-align: center; padding: 8px 4px; }
+.tarjetas span { display: block; color: #7a6a58; font-size: 8px; text-transform: uppercase; }
+.tarjetas strong { font-size: 15px; color: #e67e00; }
+
+.barra { background: #ff8c00; height: 7px; }
+table.datos { width: auto; }
+table.datos td { border: 0; padding: 2px 10px 2px 0; }

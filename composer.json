@@ -1,0 +1,10 @@
+{
+    "name": "aoiparadise/tienda-anime",
+    "description": "AoiParadise: tienda de mangas, figuras y coleccionables anime (PHP + MySQL, patrón MVC)",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "ext-mysqli": "*",
+        "dompdf/dompdf": "^3.1"
+    }
+}
